@@ -1,0 +1,22 @@
+.card{
+    width: 300px;
+    max-width: 350px;
+    border: 1px solid black;
+    border-radius: 15px;
+    overflow: hidden;
+    padding: 10px;
+    transition: all 0.5 ease-in-out;
+
+}
+.parent{
+    background-color: bisque;
+    border: 1px solid green;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+.card :hover{
+    transform:scale(1.1) ;
+}
